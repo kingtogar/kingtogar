@@ -1,16 +1,38 @@
-## Hi there 👋
+## Hi there 👋 I'm Thomas Togar Smith 👑
 
-<!--
-**kingtogar/kingtogar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Developer | Ethical Hacking Student | YouTuber
 
-Here are some ideas to get you started:
+I code from my phone using Termux and learn cybersecurity. 
+I document my journey so other beginners can learn with me.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+---
+
+### 🔐 What I'm Learning Now
+- **Ethical Hacking** - Cisco Networking Academy
+- **Open Source Intelligence (OSINT)** - learning tips, tools & techniques for investigation
+- **Programming** - Python, Java, and C++
+
+### 💻 Tech & Tools I Use
+- **Languages:** Python • Java • C++ • HTML • CSS
+- **Environment:** Termux • Linux(VM) • Git • GitHub • ADB
+- **Focus Areas:** Cybersecurity • OSINT • Web Development
+
+### 🚀 What I'm Building
+- **KingTogar.com** - My personal website and portfolio
+- Practice projects in Python, Java, and C++
+- OSINT and ethical hacking lab notes from my Cisco studies
+
+### 📺 I'm Also a YouTuber
+I post videos about learning tech, coding, and life in Liberia.
+Subscribe and learn with me from zero.
+
+<!-- Replace the link below with your real YouTube link -->
+[▶️ Watch on YouTube](https://youtube.com/@thomastogarsmith5982)
+
+### 📫 Connect With Me
+- GitHub: [@kingtogar](https://github.com/kingtogar)
+- Location: Harper, Liberia
+
+> Coding and hacking ethically from Liberia, one commit at a time. 🇱🇷
+
 -->
