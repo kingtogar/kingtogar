@@ -29,6 +29,13 @@ Subscribe and learn with me from zero.
 <!-- Replace the link below with your real YouTube link -->
 [▶️ Watch on YouTube](https://youtube.com/@thomastogarsmith5982)
 
+
+### 🎯 My Goals for 2027
+- Finish Cisco Ethical Hacking course
+- Build OSINT tools in Python
+- Grow my YouTube channel teaching beginners
+- Launch KingTogar.com fully
+
 ### 📫 Connect With Me
 - GitHub: [@kingtogar](https://github.com/kingtogar)
 - Location: Harper, Liberia
