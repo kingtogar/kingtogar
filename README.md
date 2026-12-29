@@ -33,6 +33,6 @@ Subscribe and learn with me from zero.
 - GitHub: [@kingtogar](https://github.com/kingtogar)
 - Location: Harper, Liberia
 
-> Coding and hacking ethically from Liberia, one commit at a time. 🇱🇷
+> Coding and hacking ethically, one commit at a time.
 
 -->
